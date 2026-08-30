@@ -2,6 +2,7 @@ node_modules/
 dist/
 .env
 .env*.local
+.cartridge-logic/
 .vercel
 .DS_Store
 *.log
