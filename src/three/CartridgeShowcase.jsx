@@ -454,7 +454,7 @@ export default function CartridgeShowcase({ platform, platformName, title, label
         <Canvas
           dpr={[1, 2]}
           camera={{ position: [0, 0.15, 7.4], fov: 35, near: 0.1, far: 60 }}
-          gl={{ alpha: true, antialias: true, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping }}
+          gl={{ alpha: true, antialias: false, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping }}
           fallback={<span className="showcase-fallback">{platformName} cartridge</span>}
         >
           <StudioEnvironment />
@@ -467,12 +467,13 @@ export default function CartridgeShowcase({ platform, platformName, title, label
               renders the transparent stage, so the page gradient stays put. */}
           <EffectComposer multisampling={0}>
             <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
-            {/* FXAA at full resolution, tuned for the softest pass: low edge
-                thresholds blend more pixels and subpixelQuality 1 maximises the
-                smoothing, giving the gentle, slightly soft look. */}
+            {/* Aggressive FXAA, no MSAA. Both edge thresholds at 0 process every
+                pixel and subpixelQuality 1 maximises softening, so lines come
+                out blurry-smooth rather than aliased. Cheap: one fullscreen
+                pass, no extra samples, full render resolution. */}
             <FXAA
               minEdgeThreshold={0}
-              maxEdgeThreshold={0.05}
+              maxEdgeThreshold={0}
               subpixelQuality={1}
               samples={12}
             />
