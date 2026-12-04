@@ -452,7 +452,7 @@ export default function CartridgeShowcase({ platform, platformName, title, label
     >
       <div ref={stage} className="showcase-stage" data-input="still" role="img" aria-label={description}>
         <Canvas
-          dpr={[1, 2]}
+          dpr={[2, 2]}
           camera={{ position: [0, 0.15, 7.4], fov: 35, near: 0.1, far: 60 }}
           gl={{ alpha: true, antialias: false, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping }}
           fallback={<span className="showcase-fallback">{platformName} cartridge</span>}
