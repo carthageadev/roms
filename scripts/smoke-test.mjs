@@ -18,28 +18,28 @@ const errors = []
 const FIXTURES = {
   gba: {
     platform: 'gba',
-    random: 0.05,
+    random: 0.01,
     system: 'Game Boy Advance',
     game: 'Metroid Fusion',
     label: '/images/labels/metroid-fusion.png',
   },
   nds: {
     platform: 'nds',
-    random: 0.45,
+    random: 0.28,
     system: 'Nintendo DS',
     game: 'New Super Mario Bros.',
     label: '/images/labels/new-super-mario-bros.png',
   },
   snes: {
     platform: 'snes',
-    random: 0.65,
+    random: 0.48,
     system: 'Super Nintendo',
     game: 'Chrono Trigger',
     label: '/images/labels/chrono-trigger.png',
   },
   nes: {
     platform: 'nes',
-    random: 0.75,
+    random: 0.66,
     system: 'Nintendo Entertainment System',
     game: 'Super Mario Bros. 3',
     label: '/images/labels/super-mario-bros-3.png',
@@ -47,7 +47,7 @@ const FIXTURES = {
   },
   'nes-gold': {
     platform: 'nes',
-    random: 0.85,
+    random: 0.93,
     system: 'Nintendo Entertainment System',
     game: 'The Legend of Zelda',
     label: '/images/labels/zelda-gold.png',
@@ -57,7 +57,7 @@ const FIXTURES = {
   },
   'nes-gold-2': {
     platform: 'nes',
-    random: 0.95,
+    random: 0.98,
     system: 'Nintendo Entertainment System',
     game: 'Zelda II: The Adventure of Link',
     label: '/images/labels/zelda-ii-gold.png',

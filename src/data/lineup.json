@@ -16,18 +16,30 @@
     "gba": [
       { "title": "Metroid Fusion", "cover": "/images/labels/metroid-fusion.png" },
       { "title": "Pokemon Emerald", "cover": "/images/labels/pokemon-emerald.png" },
-      { "title": "The Legend of Zelda: The Minish Cap", "cover": "/images/labels/zelda-minish-cap.png" }
+      { "title": "The Legend of Zelda: The Minish Cap", "cover": "/images/labels/zelda-minish-cap.png" },
+      { "title": "Golden Sun", "cover": "/images/labels/golden-sun.png" },
+      { "title": "Final Fantasy Tactics Advance", "cover": "/images/labels/final-fantasy-tactics-advance.png" }
     ],
     "nds": [
-      { "title": "Mario Kart DS", "cover": "/images/labels/mario-kart-ds.png" },
+      { "title": "Castlevania: Order of Ecclesia", "cover": "/images/labels/castlevania-order-of-ecclesia.png" },
       { "title": "New Super Mario Bros.", "cover": "/images/labels/new-super-mario-bros.png" },
-      { "title": "Pokemon Diamond", "cover": "/images/labels/pokemon-diamond.png" }
+      { "title": "Pokemon Diamond", "cover": "/images/labels/pokemon-diamond.png" },
+      { "title": "Fire Emblem: Shadow Dragon", "cover": "/images/labels/fire-emblem-shadow-dragon.png" },
+      { "title": "Pokemon Black Version", "cover": "/images/labels/pokemon-black-version.png" }
     ],
     "snes": [
-      { "title": "Chrono Trigger", "cover": "/images/labels/chrono-trigger.png" }
+      { "title": "Chrono Trigger", "cover": "/images/labels/chrono-trigger.png" },
+      { "title": "Super Metroid", "cover": "/images/labels/super-metroid.png" },
+      { "title": "Super Mario World", "cover": "/images/labels/super-mario-world.png" },
+      { "title": "The Legend of Zelda: A Link to the Past", "cover": "/images/labels/zelda-a-link-to-the-past.png" }
     ],
     "nes": [
-      { "title": "Super Mario Bros. 3", "cover": "/images/labels/super-mario-bros-3.png" }
+      { "title": "Super Mario Bros. 3", "cover": "/images/labels/super-mario-bros-3.png" },
+      { "title": "Castlevania", "cover": "/images/labels/castlevania.png" },
+      { "title": "Contra", "cover": "/images/labels/contra.png" },
+      { "title": "Metroid", "cover": "/images/labels/metroid.png" },
+      { "title": "Ninja Gaiden", "cover": "/images/labels/ninja-gaiden.png" },
+      { "title": "Tetris", "cover": "/images/labels/tetris.png" }
     ],
     "switch": [
       { "title": "The Legend of Zelda: Breath of the Wild", "cover": "/images/labels/zelda-breath-of-the-wild.png" },
