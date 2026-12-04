@@ -465,12 +465,12 @@ export default function CartridgeShowcase({ platform, platformName, title, label
           {inspect && <InspectRig />}
           {/* Aggressive edge smoothing over the whole frame. The composer
               renders the transparent stage, so the page gradient stays put. */}
-          <EffectComposer multisampling={0}>
+          <EffectComposer multisampling={4}>
             <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
-            {/* Aggressive FXAA, no MSAA. Both edge thresholds at 0 process every
-                pixel and subpixelQuality 1 maximises softening, so lines come
-                out blurry-smooth rather than aliased. Cheap: one fullscreen
-                pass, no extra samples, full render resolution. */}
+            {/* The cart silhouette is a transparent canvas edge, which FXAA
+                cannot smooth because it does not touch coverage/alpha. A little
+                MSAA resolves that outline; aggressive FXAA softens interior
+                lines. Full resolution, modest cost. */}
             <FXAA
               minEdgeThreshold={0}
               maxEdgeThreshold={0}
