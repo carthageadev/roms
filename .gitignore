@@ -18,6 +18,10 @@ next-env.d.ts
 .vite/
 dist/
 
+# External 3D assets: hosted outside Git, kept locally for development
+public/models/
+public/draco/
+
 # misc
 .DS_Store
 *.log

@@ -377,8 +377,6 @@ export function createDiscMaterial() {
   return material
 }
 
-useGLTF.setDecoderPath('/draco/')
-
 const labelTextureResources = new Map()
 
 export function createLabelTextureResource(url, textureQueue) {
