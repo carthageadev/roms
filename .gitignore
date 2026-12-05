@@ -10,6 +10,8 @@ next-env.d.ts
 .kilo/
 .vite/
 dist/
+public/models/
+public/draco/
 .DS_Store
 *.log
 *.tsbuildinfo
