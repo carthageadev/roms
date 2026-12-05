@@ -5,9 +5,6 @@ import lineup from './lineup.json'
 
 const model = (url, labelNodes, options = {}) => ({ url, labelNodes, ...options })
 
-const MODEL_BASE_URL = (process.env.NEXT_PUBLIC_MODEL_BASE_URL ?? '').replace(/\/+$/, '')
-const cartridgeModelUrl = (system) => `${MODEL_BASE_URL}/models/${system}/cartridge.glb`
-
 const shellMaps = (folder, ao = null, extras = {}) => ({
   map: `/textures/${folder}/base-color.png`,
   normalMap: `/textures/${folder}/normal.png`,
@@ -18,20 +15,20 @@ const shellMaps = (folder, ao = null, extras = {}) => ({
 })
 
 export const MODELS = {
-  n64: model(cartridgeModelUrl('n64'), [], {
+  n64: model('/models/n64/cartridge.glb', [], {
     shellMaterials: ['Material.001'],
     labelMaterials: ['LogoMaterial'],
     shellMaps: shellMaps('n64', 'ambient-occlusion'),
     faceRotation: 0,
   }),
-  gba: model(cartridgeModelUrl('gba'), [], {
+  gba: model('/models/gba/cartridge.glb', [], {
     labelMaterials: ['cover'],
     shellMaterials: ['lambert1'],
     innerMaterials: ['insides'],
     shellMaps: shellMaps('gba', 'ambient-occlusion'),
     rotation: [-Math.PI / 2, 0, 0],
   }),
-  nds: model(cartridgeModelUrl('nds'), ['defaultMaterial_002'], {
+  nds: model('/models/nds/cartridge.glb', ['defaultMaterial_002'], {
     shellNodes: ['defaultMaterial_001'],
     shellMaterials: ['DefaultMaterial'],
     shellMaps: {
@@ -42,7 +39,7 @@ export const MODELS = {
     },
     faceRotation: 0,
   }),
-  switch: model(cartridgeModelUrl('switch'), ['Case_001'], {
+  switch: model('/models/switch/cartridge.glb', ['Case_001'], {
     shellNodes: ['Case'],
     innerNodes: ['CircuitBoard'],
     shellMaps: {
@@ -51,7 +48,7 @@ export const MODELS = {
       aoMap: '/textures/switch/ambient-occlusion.png',
     },
   }),
-  snes: model(cartridgeModelUrl('snes'), ['Label'], {
+  snes: model('/models/snes/cartridge.glb', ['Label'], {
     // The newer US shell from Panoply: a separate label, the black strip over
     // the top edge, and the board inside. Only the front label is replaced.
     shellNodes: ['Shell'],
@@ -76,7 +73,7 @@ export const MODELS = {
     // whole texture, so the label material maps it back to the full face.
     labelUv: { u: [0.004906, 0.339399], v: [0.230855, 0.381595] },
   }),
-  nes: model(cartridgeModelUrl('nes'), ['Label'], {
+  nes: model('/models/nes/cartridge.glb', ['Label'], {
     // Panoply's full NES shell: a separate front label, the paper back, the
     // foil caution sticker, the board edge and the screws. The board keeps its
     // own maps; the shell takes one of the two skins below.
