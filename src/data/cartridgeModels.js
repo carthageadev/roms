@@ -6,11 +6,11 @@ import lineup from './lineup.json'
 const model = (url, labelNodes, options = {}) => ({ url, labelNodes, ...options })
 
 const shellMaps = (folder, ao = null, extras = {}) => ({
-  map: `/textures/${folder}/base-color.png`,
-  normalMap: `/textures/${folder}/normal.png`,
-  roughnessMap: `/textures/${folder}/roughness.png`,
-  metalnessMap: `/textures/${folder}/metallic.png`,
-  ...(ao ? { aoMap: `/textures/${folder}/${ao}.png` } : {}),
+  map: `/textures/${folder}/base-color.webp`,
+  normalMap: `/textures/${folder}/normal.webp`,
+  roughnessMap: `/textures/${folder}/roughness.webp`,
+  metalnessMap: `/textures/${folder}/metallic.webp`,
+  ...(ao ? { aoMap: `/textures/${folder}/${ao}.webp` } : {}),
   ...extras,
 })
 
@@ -32,10 +32,10 @@ export const MODELS = {
     shellNodes: ['defaultMaterial_001'],
     shellMaterials: ['DefaultMaterial'],
     shellMaps: {
-      map: '/textures/nds/base-color.jpg',
-      normalMap: '/textures/nds/normal.png',
-      roughnessMap: '/textures/nds/metallic-roughness.png',
-      metalnessMap: '/textures/nds/metallic-roughness.png',
+      map: '/textures/nds/base-color.webp',
+      normalMap: '/textures/nds/normal.webp',
+      roughnessMap: '/textures/nds/metallic-roughness.webp',
+      metalnessMap: '/textures/nds/metallic-roughness.webp',
     },
     faceRotation: 0,
   }),
@@ -44,8 +44,8 @@ export const MODELS = {
     innerNodes: ['CircuitBoard'],
     shellMaps: {
       ...shellMaps('switch'),
-      map: '/textures/switch/base-color.png',
-      aoMap: '/textures/switch/ambient-occlusion.png',
+      map: '/textures/switch/base-color.webp',
+      aoMap: '/textures/switch/ambient-occlusion.webp',
     },
   }),
   snes: model('/models/snes/cartridge.glb', ['Label'], {
@@ -66,7 +66,7 @@ export const MODELS = {
     },
     // The mask keeps screws, stickers and contacts in their own colours while
     // the plastic takes the shell grey.
-    plasticMask: '/textures/snes/plastic-mask.png',
+    plasticMask: '/textures/snes/plastic-mask.webp',
     albedoRef: '#757381',
     shellColor: '#a7a599',
     // The label mesh samples this window of the shell atlas rather than the
@@ -112,8 +112,8 @@ export const MODELS = {
     shellMaps: {
       map: '/textures/nes/base-color.webp',
       normalMap: '/textures/nes/normal.webp',
-      roughnessMap: '/textures/nes/mr.png',
-      metalnessMap: '/textures/nes/mr.png',
+      roughnessMap: '/textures/nes/mr.webp',
+      metalnessMap: '/textures/nes/mr.webp',
     },
     // The special Zelda carts are the real gold Game Paks, not a tinted grey
     // shell. Only the chosen skin's maps are requested.
@@ -150,8 +150,8 @@ export const SHOWCASE_PLATFORMS = ['gba', 'nds', 'snes', 'nes']
 // are no rarer than any other draw. Their `variant` selects the gold skin.
 export const SHOWCASE_SPECIALS = {
   nes: [
-    { title: 'The Legend of Zelda', cover: '/images/labels/zelda-gold.png', variant: 'gold' },
-    { title: 'Zelda II: The Adventure of Link', cover: '/images/labels/zelda-ii-gold.png', variant: 'gold' },
+    { title: 'The Legend of Zelda', cover: '/images/labels/zelda-gold.webp', variant: 'gold' },
+    { title: 'Zelda II: The Adventure of Link', cover: '/images/labels/zelda-ii-gold.webp', variant: 'gold' },
   ],
 }
 

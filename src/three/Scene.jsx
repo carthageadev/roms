@@ -741,7 +741,7 @@ const Cartridge = memo(function Cartridge({
   const discMat = useMemo(() => (hasDiscParts ? createDiscMaterial() : null), [hasDiscParts])
 
   const labelTex = useLabelTexture(artUrl, fallbackLabel, textureQueue)
-  const foilPatterns = useTexture(['/textures/common/foil-primary.jpg', '/textures/common/foil-secondary.jpg'])
+  const foilPatterns = useTexture(['/textures/common/foil-primary.webp', '/textures/common/foil-secondary.webp'])
   useLayoutEffect(() => {
     foilPatterns.forEach((texture) => {
       texture.flipY = false

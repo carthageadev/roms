@@ -15,14 +15,14 @@
  * SCREENSCRAPER_SOFT_NAME (the .env.local is read too).
  *
  * Two sets:
- *   catalog (default)  the 16 archive covers  -> public/images/covers/<id>.png
- *   labels             the cartridge stickers  -> public/images/labels/<slug>.png
+ *   catalog (default)  the 16 archive covers  -> public/images/covers/<id>.webp
+ *   labels             the cartridge stickers  -> public/images/labels/<slug>.webp
  *
  * Covers come from the box front. Cartridge labels come from "support-texture",
  * the sticker artwork printed on the plastic (that is the asset Panoply uses on
  * its 3D cartridges), falling back to the flat support and only then the box.
  *
- * Only one file is ever written per game and it is always a finished PNG: art
+ * Only one file is ever written per game and it is always a finished WebP: art
  * is staged next to its target and renamed into place. Label art is laid into
  * the exact window of the texture each model's UVs sample (labelFace in
  * src/data/lineup.json, measured off the GLBs) so nothing is stretched and
@@ -103,7 +103,7 @@ function labelGames() {
   for (const [platform, titles] of Object.entries(data.titles ?? {})) {
     for (const entry of titles) {
       games.push({
-        id: entry.cover.replace(/^.*\//, "").replace(/\.png$/, ""),
+        id: entry.cover.replace(/^.*\//, "").replace(/\.(png|webp)$/, ""),
         title: entry.title,
         platform,
         cover: entry.cover,
@@ -281,7 +281,7 @@ async function download(mediaUrl) {
 }
 
 /**
- * Bake the finished PNG. Covers are only scaled down.
+ * Bake the finished WebP. Covers are only scaled down.
  *
  * Label art is placed inside the sub rectangle of the texture the model's own
  * UVs sample (the "window" in src/data/lineup.json, measured off each GLB), so
@@ -309,7 +309,7 @@ async function bake(buffer, target, face = null) {
     height = Math.max(1, Math.round(sourceHeight * scale));
     await pipeline
       .resize({ width, height, fit: "fill" })
-      .png({ compressionLevel: 9 })
+      .webp({ quality: 82, effort: 6 })
       .toFile(staging);
   } else {
     const du = face.u[1] - face.u[0];
@@ -347,7 +347,7 @@ async function bake(buffer, target, face = null) {
         bottom: height - windowHeight - top,
         extendWith: "copy",
       })
-      .png({ compressionLevel: 9 })
+      .webp({ quality: 82, effort: 6 })
       .toFile(staging);
   }
   fs.renameSync(staging, target);

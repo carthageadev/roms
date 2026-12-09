@@ -9,42 +9,42 @@
   },
   "titles": {
     "n64": [
-      { "title": "Super Mario 64", "cover": "/images/labels/super-mario-64.png" },
-      { "title": "The Legend of Zelda: Ocarina of Time", "cover": "/images/labels/zelda-ocarina-of-time.png" },
-      { "title": "GoldenEye 007", "cover": "/images/labels/goldeneye-007.png" }
+      { "title": "Super Mario 64", "cover": "/images/labels/super-mario-64.webp" },
+      { "title": "The Legend of Zelda: Ocarina of Time", "cover": "/images/labels/zelda-ocarina-of-time.webp" },
+      { "title": "GoldenEye 007", "cover": "/images/labels/goldeneye-007.webp" }
     ],
     "gba": [
-      { "title": "Metroid Fusion", "cover": "/images/labels/metroid-fusion.png" },
-      { "title": "Pokemon Emerald", "cover": "/images/labels/pokemon-emerald.png" },
-      { "title": "The Legend of Zelda: The Minish Cap", "cover": "/images/labels/zelda-minish-cap.png" },
-      { "title": "Golden Sun", "cover": "/images/labels/golden-sun.png" },
-      { "title": "Final Fantasy Tactics Advance", "cover": "/images/labels/final-fantasy-tactics-advance.png" }
+      { "title": "Metroid Fusion", "cover": "/images/labels/metroid-fusion.webp" },
+      { "title": "Pokemon Emerald", "cover": "/images/labels/pokemon-emerald.webp" },
+      { "title": "The Legend of Zelda: The Minish Cap", "cover": "/images/labels/zelda-minish-cap.webp" },
+      { "title": "Golden Sun", "cover": "/images/labels/golden-sun.webp" },
+      { "title": "Final Fantasy Tactics Advance", "cover": "/images/labels/final-fantasy-tactics-advance.webp" }
     ],
     "nds": [
-      { "title": "Castlevania: Order of Ecclesia", "cover": "/images/labels/castlevania-order-of-ecclesia.png" },
-      { "title": "New Super Mario Bros.", "cover": "/images/labels/new-super-mario-bros.png" },
-      { "title": "Pokemon Diamond", "cover": "/images/labels/pokemon-diamond.png" },
-      { "title": "Fire Emblem: Shadow Dragon", "cover": "/images/labels/fire-emblem-shadow-dragon.png" },
-      { "title": "Pokemon Black Version", "cover": "/images/labels/pokemon-black-version.png" }
+      { "title": "Castlevania: Order of Ecclesia", "cover": "/images/labels/castlevania-order-of-ecclesia.webp" },
+      { "title": "New Super Mario Bros.", "cover": "/images/labels/new-super-mario-bros.webp" },
+      { "title": "Pokemon Diamond", "cover": "/images/labels/pokemon-diamond.webp" },
+      { "title": "Fire Emblem: Shadow Dragon", "cover": "/images/labels/fire-emblem-shadow-dragon.webp" },
+      { "title": "Pokemon Black Version", "cover": "/images/labels/pokemon-black-version.webp" }
     ],
     "snes": [
-      { "title": "Chrono Trigger", "cover": "/images/labels/chrono-trigger.png" },
-      { "title": "Super Metroid", "cover": "/images/labels/super-metroid.png" },
-      { "title": "Super Mario World", "cover": "/images/labels/super-mario-world.png" },
-      { "title": "The Legend of Zelda: A Link to the Past", "cover": "/images/labels/zelda-a-link-to-the-past.png" }
+      { "title": "Chrono Trigger", "cover": "/images/labels/chrono-trigger.webp" },
+      { "title": "Super Metroid", "cover": "/images/labels/super-metroid.webp" },
+      { "title": "Super Mario World", "cover": "/images/labels/super-mario-world.webp" },
+      { "title": "The Legend of Zelda: A Link to the Past", "cover": "/images/labels/zelda-a-link-to-the-past.webp" }
     ],
     "nes": [
-      { "title": "Super Mario Bros. 3", "cover": "/images/labels/super-mario-bros-3.png" },
-      { "title": "Castlevania", "cover": "/images/labels/castlevania.png" },
-      { "title": "Contra", "cover": "/images/labels/contra.png" },
-      { "title": "Metroid", "cover": "/images/labels/metroid.png" },
-      { "title": "Vice: Project Doom", "cover": "/images/labels/vice-project-doom.png" },
-      { "title": "Tetris", "cover": "/images/labels/tetris.png" }
+      { "title": "Super Mario Bros. 3", "cover": "/images/labels/super-mario-bros-3.webp" },
+      { "title": "Castlevania", "cover": "/images/labels/castlevania.webp" },
+      { "title": "Contra", "cover": "/images/labels/contra.webp" },
+      { "title": "Metroid", "cover": "/images/labels/metroid.webp" },
+      { "title": "Vice: Project Doom", "cover": "/images/labels/vice-project-doom.webp" },
+      { "title": "Tetris", "cover": "/images/labels/tetris.webp" }
     ],
     "switch": [
-      { "title": "The Legend of Zelda: Breath of the Wild", "cover": "/images/labels/zelda-breath-of-the-wild.png" },
-      { "title": "Super Mario Odyssey", "cover": "/images/labels/super-mario-odyssey.png" },
-      { "title": "Mario Kart 8 Deluxe", "cover": "/images/labels/mario-kart-8-deluxe.png" }
+      { "title": "The Legend of Zelda: Breath of the Wild", "cover": "/images/labels/zelda-breath-of-the-wild.webp" },
+      { "title": "Super Mario Odyssey", "cover": "/images/labels/super-mario-odyssey.webp" },
+      { "title": "Mario Kart 8 Deluxe", "cover": "/images/labels/mario-kart-8-deluxe.webp" }
     ]
   }
 }
